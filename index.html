@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>喫茶吉田</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+
+<div class="layout">  <!-- ★ 黒い枠＋右の詳細をまとめるラッパ -->
+
+  <!-- ★ 中央の黒い枠（今までの内容そのまま） -->
+  <div class="container">
+    <div class="main-content">
+
+      <header class="header">
+        <h1>喫茶吉田</h1>
+        <p>1974年から続く喫茶店</p>
+      </header>
+
+      <section class="today">
+        <h2>今日のおすすめ</h2>
+        <img src="images/おすすめ.jpg" alt="今日のおすすめ" class="today-img">
+        <p>自家製レトロプリンと深煎りブレンドのセット 650円</p>
+      </section>
+
+      <section class="menu">
+        <h2>メニュー</h2>
+        <div class="menu-grid">
+          <div class="menu-item">
+            <img src="images/coffee.jpg">
+            <p>ブレンドコーヒー<br>400円</p>
+          </div>
+          <div class="menu-item">
+            <img src="images/scone.jpg">
+            <p>スコーン<br>300円</p>
+          </div>
+          <div class="menu-item">
+            <img src="images/cake.jpg">
+            <p>日替わりケーキ<br>500円</p>
+          </div>
+          <div class="menu-item">
+            <img src="images/sandwich.jpg">
+            <p>サンドイッチ<br>500円</p>
+          </div>
+          <div class="menu-item">
+            <img src="images/pudding.jpg">
+            <p>固めのレトロプリン<br>300円</p>
+          </div>
+          <div class="menu-item">
+            <img src="images/cafelatte.jpg">
+            <p>カフェラテ<br>450円</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="info">
+        <div class="shop-info-box">
+          <div class="shop-info">
+            <h3>店舗情報</h3>
+            <p>香川県高松市常磐町1-3-1</p>
+          </div>
+          <div class="map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3294.4431827693193!2d134.0502097759956!3d34.3391972730503!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3553eb9bf27ec0c7%3A0xc1878c473d15b606!2z44CSNzYwLTAwNTQg6aaZ5bed55yM6auY5p2-5biC5bi456OQ55S677yR5LiB55uu77yT4oiS77yR!5e0!3m2!1sja!2sjp!4v1768459440553!5m2!1sja!2sjp"
+              width="100%"
+              height="250"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </section>
+
+      <section class="owner">
+        <h2>オーナー紹介</h2>
+        <div class="owner-box">
+          <img src="images/owner.jpg" alt="オーナー写真">
+          <div class="owner-text">
+            <h3>オーナー 吉田</h3>
+            <p>
+              実際にお話を聞いてその人の好みに合った豆を挽いて淹れる  
+              オリジナルブレンドコーヒーを提供しています。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        © 喫茶吉田 <span class="cat">🐾</span>
+      </footer>
+
+    </div>
+  </div>
+
+  <!-- ★ 黒い枠の“外側右”に出す縦長の詳細情報 -->
+  <aside class="side-detail">
+  <div class="accordion">
+
+    <div class="accordion-item">
+      <button class="accordion-title">Wi‑Fi</button>
+      <div class="accordion-content">
+        <p>店内全席で無料Wi‑Fiをご利用いただけます。<br>
+        パスワードはスタッフにお声がけください。</p>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <button class="accordion-title">席数</button>
+      <div class="accordion-content">
+        <p>全24席（カウンター6席、テーブル18席）</p>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <button class="accordion-title">喫煙</button>
+      <div class="accordion-content">
+        <p>喫煙可能です。（小さいお子様やペット同伴の方はお気を付けください。）</p>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <button class="accordion-title">モーニング</button>
+      <div class="accordion-content">
+        <p>7:00〜11:00 までモーニングセットをご用意しています。</p>
+      </div>
+    </div>
+
+    <!-- ★ モーニングの外に出す！ -->
+    <div class="accordion-item">
+      <button class="accordion-title">営業時間</button>
+      <div class="accordion-content">
+        <p>7:00〜20:00</p>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <button class="accordion-title">定休日</button>
+      <div class="accordion-content">
+        <p>日曜日</p>
+      </div>
+    </div>
+
+  </div>
+</aside>
+
+
+</div>
+
+<!-- ★★★ JavaScript はここに入れる！ ★★★ -->
+<script>
+  const items = document.querySelectorAll('.accordion-title');
+
+  items.forEach(item => {
+    item.addEventListener('click', () => {
+      const content = item.nextElementSibling;
+
+      // ▼ アイコン切り替え
+      item.classList.toggle('active');
+
+      // 開閉アニメーション
+      if (content.style.maxHeight) {
+        content.style.maxHeight = null;
+      } else {
+        content.style.maxHeight = content.scrollHeight + "px";
+      }
+    });
+  });
+</script>
+
+
+</body>
+</html>
